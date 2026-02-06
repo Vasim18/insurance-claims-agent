@@ -1,0 +1,19 @@
+Policy Number: POL123456
+Policyholder Name: John Doe
+Effective Dates: 01-01-2024 to 01-01-2025
+
+Incident Date: 12-01-2025
+Incident Time: 10:30 AM
+Location: Mumbai
+Description: Minor accident, no fraud involved
+
+Claimant: John Doe
+Contact Details: 9876543210
+
+Asset Type: Car
+Asset ID: CAR9876
+Estimated Damage: 20000
+
+Claim Type: vehicle
+Attachments: photos.pdf
+Initial Estimate: 20000
